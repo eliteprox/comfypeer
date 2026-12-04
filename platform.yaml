@@ -1,0 +1,5 @@
+context: .
+dockerfile: Dockerfile
+port: 3000
+health: /api/health
+replicas: 2
